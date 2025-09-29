@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Foodie Meetup",
+    "slug": "foodie-meetup",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FDF5E6"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.foodiemeetup.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.foodiemeetup.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "6dbb9837-6a65-4490-ada0-1dd573b64451"
+      }
+    }
+  }
+}
